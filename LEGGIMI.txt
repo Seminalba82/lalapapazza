@@ -1,0 +1,32 @@
+'A LAPA PAZZA — v0.7
+Gioco creato da Alberto Seminerio · di proprietà di Il Capone Quiz™ · Tutti i diritti riservati
+Dati mappa © contributori OpenStreetMap (ODbL) — la scritta va lasciata nel gioco.
+
+COME PUBBLICARLO (come gli altri giochi)
+- Carica tutta la cartella su GitHub e collegala a Vercel (nessuna compilazione: è un sito statico).
+- Si apre da index.html.
+
+LA MAPPA DI AGRIGENTO
+- La prima volta il gioco scarica le strade e i palazzi veri di Agrigento da OpenStreetMap
+  (da Villaseta a Villaggio Mosè, dal centro a San Leone) e li salva nel telefono/PC.
+  Dalla seconda volta parte subito.
+- Se OpenStreetMap non risponde, parte una "mappa di riserva" approssimata.
+- Per non dipendere da OpenStreetMap (consigliato prima del lancio):
+  1. apri il gioco con ?esportamappa in fondo all'indirizzo (es. .../?esportamappa)
+  2. aspetta che scarichi la mappa, poi premi "Scarica la mappa (agrigento.json)"
+  3. metti il file nella cartella mappa/ con il nome agrigento.json e ripubblica.
+- Per forzare un nuovo scaricamento: Opzioni > Riscarica la mappa, oppure ?osm in fondo all'indirizzo.
+
+LA RADIO
+- Stazioni 1 e 2 sono generate dal gioco (tarantella e musica di mare).
+- Stazione 3 "Radio del Capone": metti i tuoi MP3 nella cartella radio/ e scrivi l'elenco
+  in radio/lista.json, così:
+  [{"titolo": "Il mio brano", "file": "brano1.mp3"}, {"titolo": "Altro brano", "file": "brano2.mp3"}]
+
+COMANDI
+Tastiera: WASD/frecce guida · Spazio freno a mano · Shift nitro · H clacson · Q rispondi
+C camera · R torna in strada · G mappa · 1-9 punti di partenza · N radio · K stazione · M brano · Esc menu
+Controller e touch supportati.
+
+IL CAPONE
+- Il personaggio a piedi e le sue mosse (js/capone-sciarra.js) sono presi da Sciarra v2.6.
